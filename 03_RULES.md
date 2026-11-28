@@ -101,11 +101,11 @@ from the beginning, not stapled on as an afterthought.
 
 ## ACE In Practice ##
 
-- This part is under development
-- See the new version of MCB185 (soon)
-- A full example will be given here too
+MCB185 is pivoting from line-by-line coding to prompt-engineering. Students in
+MCB185 will learn how to write their intent to direct the implementation using
+ReSPEC documents (see https://github.com/KorfLab/respec).
 
-------------------------------------------------------------------------------
+---------------------------------
 
 ## Legacy Rules ##
 
